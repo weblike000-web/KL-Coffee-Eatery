@@ -1,0 +1,6 @@
+{
+  "name": "KL Coffee & Eatery — Salatiga",
+  "description": "Website demo editorial majalah untuk KL Coffee & Eatery di Pulutan, Salatiga: kopi, hidangan hotplate, nasi daun jeruk, view gunung dan sawah, serta live musik Kamis–Minggu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
